@@ -8,7 +8,7 @@ export const projects = [
     category: "GenAI/SaaS",
     dates: "Jun 2026 – Present",
     ongoing: true,
-    description: "Agentic AI platform I built solo that drafts SBIR Phase I Project Pitches and full proposals for NSF, DoD and NASA. Generate, critique and refine workflow, agency templates, compliance checks, Stripe payments and Word export.",
+    description: "Agentic AI platform I built solo that drafts SBIR Phase I Project Pitches and full proposals for NIH, NSF, Department of War and NASA. Generate, critique and refine workflow, agency templates, compliance checks, Stripe payments and Word export.",
     tags: ["Claude API", "Python", "FastAPI", "Agentic AI"],
     url: "https://www.grantentic.us/",
     image: "/images/projects/grantentic.jpg"
