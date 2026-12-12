@@ -71,7 +71,7 @@ export const experience = [
     title: "Founder",
     company: "Grantentic",
     location: "Remote",
-    dateRange: "Mar 2026 – Present",
+    dateRange: "Jun 2026 – Present",
     isCurrent: true,
     highlights: [
       "Built and launched solo an agentic AI platform that automates SBIR Phase I Project Pitches and full proposals for deep tech, aerospace, and dual-use startups pursuing non-dilutive federal funding from NSF, DoD, and NASA.",
@@ -167,7 +167,7 @@ export const experience = [
     title: "Founder & Principal Consultant",
     company: "Tom Erickson Consulting",
     location: "International",
-    dateRange: "Jan 2008 – Feb 2020",
+    dateRange: "Jan 2008 – Present",
     isCurrent: false,
     isOlder: true,
     highlights: [
@@ -183,7 +183,7 @@ export const projects = [
     title: "Grantentic",
     company: "Grantentic",
     category: "GenAI/SaaS",
-    dates: "Mar 2026 – Present",
+    dates: "Jun 2026 – Present",
     ongoing: true,
     description: "Agentic AI platform I built solo that drafts SBIR Phase I Project Pitches and full proposals for NSF, DoD and NASA. Generate, critique and refine workflow, agency templates, compliance checks, Stripe payments and Word export.",
     tags: ["Claude API", "Python", "FastAPI", "Agentic AI"],
