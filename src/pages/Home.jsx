@@ -205,8 +205,8 @@ function Home() {
                       {consultingRole?.description}
                     </p>
                     <div className="flex flex-wrap gap-2">
-                      <span className="px-2 py-1 text-xs rounded bg-accent-500/10 text-accent-500">29+ Projects</span>
-                      <span className="px-2 py-1 text-xs rounded bg-accent-500/10 text-accent-500">7 Repeat Clients</span>
+                      <span className="px-2 py-1 text-xs rounded bg-accent-500/10 text-accent-500">29+ Clients</span>
+                      <span className="px-2 py-1 text-xs rounded bg-accent-500/10 text-accent-500">14 Repeat Clients</span>
                     </div>
                   </div>
                 </div>
