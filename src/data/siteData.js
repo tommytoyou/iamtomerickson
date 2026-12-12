@@ -22,7 +22,7 @@ export const personalInfo = {
     "Corporate Training & Leadership Development"
   ],
   stats: [
-    { value: "37+", label: "Upwork Engagements" },
+    { value: "52+", label: "Parker Dewey Projects" },
     { value: "15+", label: "Years Experience" },
     { value: "18", label: "Years Toastmasters" },
     { value: "6", label: "PMI Credentials" }
@@ -105,7 +105,7 @@ export const experience = [
     dateRange: "May 2024 – Aug 2026",
     isCurrent: false,
     highlights: [
-      "Led a portfolio of 30+ short-cycle consulting engagements for small businesses, nonprofits, and regional organizations, delivering multi-workstream programs across digital delivery, operations strategy, analytics, and go-to-market execution.",
+      "Led a portfolio of 52+ short-cycle projects for small businesses, nonprofits, and regional organizations, delivering multi-workstream programs across digital delivery, operations strategy, analytics, and go-to-market execution.",
       "Owned program scoping, stakeholder alignment, delivery planning, and execution across parallel initiatives, translating ambiguous business needs into execution-ready roadmaps, dashboards, and operating frameworks.",
       "Managed 20+ concurrent initiatives across technology, marketing, operations, and analytics workstreams; delivered governance dashboards, KPI frameworks, and decision-support models for executive stakeholders.",
       "Supported a $2.5M BUILD grant application through benefit–cost analysis and documentation. Designed and executed Agile delivery workflows for repeatable, fast-turn implementations."
