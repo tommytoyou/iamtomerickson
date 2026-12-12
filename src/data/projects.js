@@ -54,8 +54,8 @@ export const projects = [
     title: "Neuman-class 6U CubeSat",
     company: "Deep Space Dynamics",
     category: "Space Tech",
-    dates: "2024 – Present",
-    ongoing: true,
+    dates: "Jun 2024 – Jan 2026",
+    ongoing: false,
     description: "6U CubeSat class for space situational awareness, PNT, space weather intelligence and deep space communications at Venus, Earth, Luna and Mars Lagrange points (L4/L5). Bill of materials complete; engineering model in development.",
     tags: ["CubeSat", "PNT", "Deep Space", "Aerospace"],
     image: "/images/projects/spacedrone.jpg"

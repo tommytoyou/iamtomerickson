@@ -84,8 +84,8 @@ export const experience = [
     title: "Founder & CEO",
     company: "Deep Space Dynamics",
     location: "Remote",
-    dateRange: "Jun 2024 – Present",
-    isCurrent: true,
+    dateRange: "Jun 2024 – Jan 2026",
+    isCurrent: false,
     description: "Aerospace company developing Neuman-class 6U CubeSats and space weather intelligence for satellite operators, aviation and critical infrastructure.",
     highlights: [
       "Early-stage aerospace company developing space situational awareness and space weather intelligence capabilities for satellite operators, aviation, and critical infrastructure.",
