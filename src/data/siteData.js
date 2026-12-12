@@ -9,7 +9,7 @@ export const personalInfo = {
   website: "https://iamtomerickson.com",
   companyWebsite: "https://tswi.us",
   bio: {
-    short: "Founder & CEO of Grantentic, an agentic AI platform I built solo that drafts SBIR Phase I Project Pitches and full proposals for deep tech, aerospace and dual-use startups pursuing NSF, DoD and NASA funding. Recent KU B.Sc. Project Management graduate (Dec 2025, Honor Roll) with 15+ years scaling initiatives across aerospace, AI, government, and international markets.",
+    short: "Founder & CEO of Grantentic, an agentic AI platform I built solo that drafts SBIR Phase I Project Pitches and full proposals for deep tech, aerospace and dual-use startups pursuing NIH, NSF, Department of War and NASA funding. Recent KU B.Sc. Project Management graduate (Dec 2025, Honor Roll) with 15+ years scaling initiatives across aerospace, AI, government, and international markets.",
     extended: [
       "Founder, project leader, and strategist with 15+ years scaling technology-driven initiatives across aerospace, AI, government programs, and international markets.",
       "Proven ability to lead distributed organizations and translate frontier technologies into viable platforms.",
@@ -22,7 +22,7 @@ export const personalInfo = {
     "Corporate Training & Leadership Development"
   ],
   stats: [
-    { value: "37+", label: "Upwork Engagements" },
+    { value: "52+", label: "Parker Dewey Projects" },
     { value: "15+", label: "Years Experience" },
     { value: "18", label: "Years Toastmasters" },
     { value: "6", label: "PMI Credentials" }
@@ -73,9 +73,9 @@ export const experience = [
     location: "Remote",
     dateRange: "Jun 2026 – Present",
     isCurrent: true,
-    description: "Agentic AI platform that drafts SBIR Phase I Project Pitches and full proposals for deep tech, aerospace and dual-use startups pursuing NSF, DoD and NASA funding.",
+    description: "Agentic AI platform that drafts SBIR Phase I Project Pitches and full proposals for deep tech, aerospace and dual-use startups pursuing NIH, NSF, Department of War and NASA funding.",
     highlights: [
-      "Built and launched solo an agentic AI platform that automates SBIR Phase I Project Pitches and full proposals for deep tech, aerospace, and dual-use startups pursuing non-dilutive federal funding from NSF, DoD, and NASA.",
+      "Built and launched solo an agentic AI platform that automates SBIR Phase I Project Pitches and full proposals for deep tech, aerospace, and dual-use startups pursuing non-dilutive federal funding from NIH, NSF, Department of War, and NASA.",
       "Technical stack: Python, FastAPI, HTMX, and the Claude API. Features a full Generate → Critique → Refine agentic workflow, agency-specific templates, real-time compliance validation, 7-point quality checks, Stripe payments, and exports submission-ready Word documents.",
       "Responsibilities span full product strategy and roadmap, end-to-end full-stack development, agentic AI workflow design and prompt engineering, customer discovery, payments, infrastructure, deployment, and go-to-market. Live at grantentic.us."
     ]
@@ -105,7 +105,7 @@ export const experience = [
     dateRange: "May 2024 – Aug 2026",
     isCurrent: false,
     highlights: [
-      "Led a portfolio of 30+ short-cycle consulting engagements for small businesses, nonprofits, and regional organizations, delivering multi-workstream programs across digital delivery, operations strategy, analytics, and go-to-market execution.",
+      "Led a portfolio of 52+ short-cycle projects for small businesses, nonprofits, and regional organizations, delivering multi-workstream programs across digital delivery, operations strategy, analytics, and go-to-market execution.",
       "Owned program scoping, stakeholder alignment, delivery planning, and execution across parallel initiatives, translating ambiguous business needs into execution-ready roadmaps, dashboards, and operating frameworks.",
       "Managed 20+ concurrent initiatives across technology, marketing, operations, and analytics workstreams; delivered governance dashboards, KPI frameworks, and decision-support models for executive stakeholders.",
       "Supported a $2.5M BUILD grant application through benefit–cost analysis and documentation. Designed and executed Agile delivery workflows for repeatable, fast-turn implementations."
