@@ -258,15 +258,6 @@ export const projects = [
     image: "/images/projects/wildroots.jpg"
   },
   {
-    id: "defiant-meals",
-    title: "Defiant Meals Platform",
-    company: "Parker Dewey",
-    category: "Web Dev",
-    description: "Restaurant management and ordering system. Delivered across 5 consecutive projects with repeat client.",
-    tags: ["Full-Stack", "Restaurant Tech", "Repeat Client"],
-    image: "/images/projects/defiant-meals.jpg"
-  },
-  {
     id: "myloop-gtm",
     title: "MyLoop GTM Strategy",
     company: "Parker Dewey",
