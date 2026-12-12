@@ -9,7 +9,7 @@ export const personalInfo = {
   website: "https://iamtomerickson.com",
   companyWebsite: "https://tswi.us",
   bio: {
-    short: "Recent KU B.Sc. Project Management graduate (Dec 2025, Honor Roll). Former Founder of Deep Space Dynamics (2024-2025). 15+ years scaling initiatives across aerospace, AI, government, and international markets.",
+    short: "Recent KU B.Sc. Project Management graduate (Dec 2025, Honor Roll). Founder and CEO of Deep Space Dynamics. 15+ years scaling initiatives across aerospace, AI, government, and international markets.",
     extended: [
       "Founder, project leader, and strategist with 15+ years scaling technology-driven initiatives across aerospace, AI, government programs, and international markets.",
       "Proven ability to lead distributed organizations and translate frontier technologies into viable platforms.",
@@ -80,16 +80,18 @@ export const experience = [
     ]
   },
   {
-    id: "erickson-space-systems",
-    title: "Founder CEO",
-    company: "Erickson Space Systems",
+    id: "deep-space-dynamics",
+    title: "Founder & CEO",
+    company: "Deep Space Dynamics",
     location: "Remote",
-    dateRange: "Feb 2026 – Present",
+    dateRange: "Jun 2024 – Present",
     isCurrent: true,
+    description: "Aerospace company developing Neuman-class 6U CubeSats and space weather intelligence for satellite operators, aviation and critical infrastructure.",
     highlights: [
       "Early-stage aerospace company developing space situational awareness and space weather intelligence capabilities for satellite operators, aviation, and critical infrastructure.",
       "TSWI (tswi.us) — a tactical space weather intelligence platform, live in beta — delivers real-time solar monitoring, AI-powered flare predictions, 3D visualization, and operational decision support for satellite operators, aviation, power grid operators, and HF communications users.",
       "Neuman-C, a 6U CubeSat class designed for space situational awareness and planetary science missions: BOM complete, engineering model in development.",
+      "Directed SBIR abstract and NSF pitch for a proof-of-concept deployment of CubeSats at Venus, Earth, Luna, and Mars gravitationally stable Lagrange points (L4/L5). Secured technical partnerships in post-quantum encryption (CYber Intel Solutions), secure comms (SEQRE), radiation resilience (The Rad Team), and AI-driven space autonomy.",
       "AI native: AI is embedded at every stage of the development lifecycle, from spacecraft design through operational data services, enabling a small team to ship at the pace and quality previously reserved for large aerospace primes.",
       "Also supports external clients through contract engagements in agentic AI development, technical program management, and space weather intelligence consulting."
     ]
@@ -120,19 +122,6 @@ export const experience = [
       "Conducted OPM3 maturity assessment and designed custom Agile-blockchain hybrid PM methodology, advancing organizational maturity from Level 2 to Level 3.",
       "Built a Combined Governance Dashboard integrating financial planning, QA, risk management, and performance tracking with 32 KPIs aligned to PMI standards and ISO 9001.",
       "Created operational efficiency roadmap projecting 30:1 ROI through automation, targeting $100K+ annual cost savings and 30% reduction in manual effort. Delivered 2026-2027 strategic innovation roadmap including GPU network scaling (5x growth), enterprise sales frameworks, and market expansion plans."
-    ]
-  },
-  {
-    id: "deep-space-dynamics",
-    title: "Project Manager, Space Systems & GenAI | Founder & CEO",
-    company: "Deep Space Dynamics",
-    location: "Sheridan, Wyoming, United States · Remote",
-    dateRange: "Jun 2024 – Dec 2025",
-    isCurrent: false,
-    highlights: [
-      "Led the end-to-end development of the Neuman-class 6U SpaceDrone, a scalable platform designed for PNT, Tactical Space Weather Intelligence, and deep space high-bandwidth comms. Directed multi-disciplinary team across remote locations to finalize standard Neuman architecture, payload specs, and mission profiles.",
-      "Directed SBIR abstract and NSF pitch for a proof-of-concept deployment of CubeSats at Venus, Earth, Luna, and Mars gravitationally stable Lagrange points (L4/L5). Secured technical partnerships in post-quantum encryption (CYber Intel Solutions), secure comms (SEQRE), radiation resilience (The Rad Team), and AI-driven space autonomy.",
-      "Developed TSWI MVP dashboard for real-time space weather intelligence, integrating AI-driven analytics for Lagrange point monitoring and autonomous mission planning."
     ]
   },
   {
@@ -204,7 +193,7 @@ export const projects = [
   {
     id: "tswi-dashboard",
     title: "TSWI Space Weather Intelligence",
-    company: "Erickson Space Systems",
+    company: "Independent",
     category: "AI/Space",
     dates: "Dec 2025 – Present · Live in beta",
     ongoing: true,
@@ -240,7 +229,7 @@ export const projects = [
   {
     id: "neuman-spacedrone",
     title: "Neuman-class 6U CubeSat",
-    company: "Erickson Space Systems",
+    company: "Deep Space Dynamics",
     category: "Space Tech",
     dates: "2024 – Present",
     ongoing: true,
