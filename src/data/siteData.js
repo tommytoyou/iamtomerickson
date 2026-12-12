@@ -170,7 +170,7 @@ export const experience = [
     location: "International",
     dateRange: "Jan 2008 – Present",
     isCurrent: false,
-    description: "Leadership development programs and project management consulting for executives and organizations.",
+    description: "Independent consulting practice delivering contract project management, executive training, and communications for corporate, government, and international clients.",
     isOlder: true,
     highlights: [
       "Designed and delivered year-long leadership development programs for mid-level and senior executives at Benchmark Inc. and Genus plc.",

@@ -8,6 +8,7 @@ const Card = forwardRef(
       className = "",
       hover = true,
       gradient = false,
+      background,
       padding = "p-6",
       ...props
     },
@@ -15,7 +16,9 @@ const Card = forwardRef(
   ) => {
     const baseStyles = "rounded-xl transition-all duration-300";
 
-    const backgroundStyles = gradient
+    const backgroundStyles = background
+      ? background
+      : gradient
       ? "bg-gradient-to-br from-accent-500/10 via-purple-500/10 to-accent-600/10 border border-accent-500/20"
       : "bg-navy-100 dark:bg-navy-800/50 border border-navy-200 dark:border-navy-700";
 
