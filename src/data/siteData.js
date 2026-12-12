@@ -9,7 +9,7 @@ export const personalInfo = {
   website: "https://iamtomerickson.com",
   companyWebsite: "https://tswi.us",
   bio: {
-    short: "Recent KU B.Sc. Project Management graduate (Dec 2025, Honor Roll). Former Founder of Deep Space Dynamics (2024-2025). 15+ years scaling initiatives across aerospace, AI, government, and international markets.",
+    short: "Recent KU B.Sc. Project Management graduate (Dec 2025, Honor Roll). Founder and CEO of Deep Space Dynamics. 15+ years scaling initiatives across aerospace, AI, government, and international markets.",
     extended: [
       "Founder, project leader, and strategist with 15+ years scaling technology-driven initiatives across aerospace, AI, government programs, and international markets.",
       "Proven ability to lead distributed organizations and translate frontier technologies into viable platforms.",
@@ -71,7 +71,7 @@ export const experience = [
     title: "Founder",
     company: "Grantentic",
     location: "Remote",
-    dateRange: "Mar 2026 – Present",
+    dateRange: "Jun 2026 – Present",
     isCurrent: true,
     highlights: [
       "Built and launched solo an agentic AI platform that automates SBIR Phase I Project Pitches and full proposals for deep tech, aerospace, and dual-use startups pursuing non-dilutive federal funding from NSF, DoD, and NASA.",
@@ -80,16 +80,18 @@ export const experience = [
     ]
   },
   {
-    id: "erickson-space-systems",
-    title: "Founder CEO",
-    company: "Erickson Space Systems",
+    id: "deep-space-dynamics",
+    title: "Founder & CEO",
+    company: "Deep Space Dynamics",
     location: "Remote",
-    dateRange: "Feb 2026 – Present",
+    dateRange: "Jun 2024 – Present",
     isCurrent: true,
+    description: "Aerospace company developing Neuman-class 6U CubeSats and space weather intelligence for satellite operators, aviation and critical infrastructure.",
     highlights: [
       "Early-stage aerospace company developing space situational awareness and space weather intelligence capabilities for satellite operators, aviation, and critical infrastructure.",
       "TSWI (tswi.us) — a tactical space weather intelligence platform, live in beta — delivers real-time solar monitoring, AI-powered flare predictions, 3D visualization, and operational decision support for satellite operators, aviation, power grid operators, and HF communications users.",
       "Neuman-C, a 6U CubeSat class designed for space situational awareness and planetary science missions: BOM complete, engineering model in development.",
+      "Directed SBIR abstract and NSF pitch for a proof-of-concept deployment of CubeSats at Venus, Earth, Luna, and Mars gravitationally stable Lagrange points (L4/L5). Secured technical partnerships in post-quantum encryption (CYber Intel Solutions), secure comms (SEQRE), radiation resilience (The Rad Team), and AI-driven space autonomy.",
       "AI native: AI is embedded at every stage of the development lifecycle, from spacecraft design through operational data services, enabling a small team to ship at the pace and quality previously reserved for large aerospace primes.",
       "Also supports external clients through contract engagements in agentic AI development, technical program management, and space weather intelligence consulting."
     ]
@@ -120,19 +122,6 @@ export const experience = [
       "Conducted OPM3 maturity assessment and designed custom Agile-blockchain hybrid PM methodology, advancing organizational maturity from Level 2 to Level 3.",
       "Built a Combined Governance Dashboard integrating financial planning, QA, risk management, and performance tracking with 32 KPIs aligned to PMI standards and ISO 9001.",
       "Created operational efficiency roadmap projecting 30:1 ROI through automation, targeting $100K+ annual cost savings and 30% reduction in manual effort. Delivered 2026-2027 strategic innovation roadmap including GPU network scaling (5x growth), enterprise sales frameworks, and market expansion plans."
-    ]
-  },
-  {
-    id: "deep-space-dynamics",
-    title: "Project Manager, Space Systems & GenAI | Founder & CEO",
-    company: "Deep Space Dynamics",
-    location: "Sheridan, Wyoming, United States · Remote",
-    dateRange: "Jun 2024 – Dec 2025",
-    isCurrent: false,
-    highlights: [
-      "Led the end-to-end development of the Neuman-class 6U SpaceDrone, a scalable platform designed for PNT, Tactical Space Weather Intelligence, and deep space high-bandwidth comms. Directed multi-disciplinary team across remote locations to finalize standard Neuman architecture, payload specs, and mission profiles.",
-      "Directed SBIR abstract and NSF pitch for a proof-of-concept deployment of CubeSats at Venus, Earth, Luna, and Mars gravitationally stable Lagrange points (L4/L5). Secured technical partnerships in post-quantum encryption (CYber Intel Solutions), secure comms (SEQRE), radiation resilience (The Rad Team), and AI-driven space autonomy.",
-      "Developed TSWI MVP dashboard for real-time space weather intelligence, integrating AI-driven analytics for Lagrange point monitoring and autonomous mission planning."
     ]
   },
   {
@@ -178,7 +167,7 @@ export const experience = [
     title: "Founder & Principal Consultant",
     company: "Tom Erickson Consulting",
     location: "International",
-    dateRange: "Jan 2008 – Feb 2020",
+    dateRange: "Jan 2008 – Present",
     isCurrent: false,
     isOlder: true,
     highlights: [
@@ -190,33 +179,74 @@ export const experience = [
 
 export const projects = [
   {
-    id: "neuman-spacedrone",
-    title: "Neuman-class SpaceDrone",
-    company: "Erickson Space Systems",
-    category: "Space Tech",
-    description: "6U CubeSat platform designed for PNT, space weather intelligence, and deep space communications at Venus, Earth, Luna, and Mars Lagrange points (L4/L5).",
-    tags: ["CubeSat", "PNT", "Deep Space", "Aerospace"],
-    image: "/images/projects/spacedrone.jpg"
+    id: "grantentic",
+    title: "Grantentic",
+    company: "Grantentic",
+    category: "GenAI/SaaS",
+    dates: "Jun 2026 – Present",
+    ongoing: true,
+    description: "Agentic AI platform I built solo that drafts SBIR Phase I Project Pitches and full proposals for NSF, DoD and NASA. Generate, critique and refine workflow, agency templates, compliance checks, Stripe payments and Word export.",
+    tags: ["Claude API", "Python", "FastAPI", "Agentic AI"],
+    url: "https://www.grantentic.us/",
+    image: "/images/projects/grantentic.jpg"
   },
   {
     id: "tswi-dashboard",
-    title: "TSWI-AI Dashboard",
-    company: "Erickson Space Systems",
+    title: "TSWI Space Weather Intelligence",
+    company: "Independent",
     category: "AI/Space",
-    description: "Real-time Tactical Space Weather Intelligence platform with AI-driven analytics and autonomous mission planning capabilities.",
-    tags: ["AI", "Dashboard", "Space Weather", "Real-time"],
+    dates: "Dec 2025 – Present · Live in beta",
+    ongoing: true,
+    description: "Tactical space weather intelligence platform. Real-time NOAA and NASA solar data, AI flare predictions, a 3D globe and decision support for satellite, aviation, power grid and HF radio operators.",
+    tags: ["Next.js", "CesiumJS", "Claude API", "Space Weather"],
     url: "https://tswi.us",
     image: "/images/projects/tswi.jpg"
   },
   {
-    id: "grantentic",
-    title: "Grantentic GenAI",
+    id: "ai-infrastructure-atlas",
+    title: "AI Infrastructure Atlas",
     company: "Grantentic",
+    category: "Data & Dashboards",
+    dates: "Oct 2026 – Present",
+    ongoing: true,
+    description: "Interactive world map of 42 source-backed AI data centers and campuses in 18 countries. Every site is tagged by evidence level and operating status, with a link to the public source behind it.",
+    tags: ["React", "TypeScript", "Leaflet", "Data Viz"],
+    url: "https://ai-infrastructure-map.com",
+    image: "/images/projects/ai-atlas.jpg"
+  },
+  {
+    id: "ai-prompt-library",
+    title: "AI Prompt Library",
+    company: "Independent",
     category: "GenAI/SaaS",
-    description: "AI-powered application automating SBIR Phase 1 grant workflows from ideation to submission.",
-    tags: ["GenAI", "SaaS", "Grant Writing", "Automation"],
-    url: "https://www.grantentic.us/",
-    image: "/images/projects/grantentic.jpg"
+    dates: "Aug 2026 – Present",
+    ongoing: true,
+    description: "Free library of 2,430 ready-to-use AI prompts for solopreneurs and small businesses, covering 20 business areas, with search and filters for Claude, ChatGPT, Gemini and Midjourney.",
+    tags: ["Next.js", "TypeScript", "Tailwind", "Vercel"],
+    url: "https://www.aipromptlibrary.us",
+    image: "/images/projects/promptlibrary.jpg"
+  },
+  {
+    id: "neuman-spacedrone",
+    title: "Neuman-class 6U CubeSat",
+    company: "Deep Space Dynamics",
+    category: "Space Tech",
+    dates: "2024 – Present",
+    ongoing: true,
+    description: "6U CubeSat class for space situational awareness, PNT, space weather intelligence and deep space communications at Venus, Earth, Luna and Mars Lagrange points (L4/L5). Bill of materials complete; engineering model in development.",
+    tags: ["CubeSat", "PNT", "Deep Space", "Aerospace"],
+    image: "/images/projects/spacedrone.jpg"
+  },
+  {
+    id: "depin-dashboard",
+    title: "DePIN Sector Intelligence Dashboard",
+    company: "DPIN Foundation",
+    category: "Data & Dashboards",
+    dates: "Aug 2025 – Dec 2025",
+    description: "Live dashboard for the decentralized physical infrastructure sector: market cap and token moves from CoinGecko, device counts, sector revenue and project mix, built to support DPIN Foundation's strategy work.",
+    tags: ["React", "Netlify Functions", "CoinGecko API", "Claude Code"],
+    url: "https://dpin-combined-governance-dashboard.netlify.app",
+    image: "/images/projects/depin-dashboard.jpg"
   },
   {
     id: "wild-roots",

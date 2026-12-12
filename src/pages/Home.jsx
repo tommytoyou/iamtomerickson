@@ -175,7 +175,7 @@ function Home() {
                   </div>
                   <div>
                     <h3 className="font-display text-xl font-semibold text-navy-900 dark:text-white mb-2">
-                      Deep Space Dynamics (Former)
+                      Deep Space Dynamics
                     </h3>
                     <p className="text-navy-600 dark:text-navy-300 text-sm mb-4">
                       {dsdRole?.description}

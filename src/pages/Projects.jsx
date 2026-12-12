@@ -31,7 +31,7 @@ function ProjectImage({ src, alt }) {
   );
 }
 
-const categories = ["All", "Space Tech", "AI/Space", "GenAI/SaaS", "Web Dev", "Marketing", "Consulting"];
+const categories = ["All", "Ongoing", "Space Tech", "AI/Space", "GenAI/SaaS", "Data & Dashboards", "Web Dev", "Marketing", "Consulting"];
 
 const categoryColors = {
   "Space Tech": "bg-purple-500/10 text-purple-500 border-purple-500/20",
@@ -40,6 +40,7 @@ const categoryColors = {
   "Web Dev": "bg-orange-500/10 text-orange-500 border-orange-500/20",
   "Marketing": "bg-pink-500/10 text-pink-500 border-pink-500/20",
   "Consulting": "bg-cyan-500/10 text-cyan-500 border-cyan-500/20",
+  "Data & Dashboards": "bg-amber-500/10 text-amber-500 border-amber-500/20",
 };
 
 function Projects() {
@@ -76,7 +77,9 @@ function Projects() {
   const filteredProjects =
     activeFilter === "All"
       ? projects
-      : projects.filter((project) => project.category === activeFilter);
+      : activeFilter === "Ongoing"
+        ? projects.filter((project) => project.ongoing)
+        : projects.filter((project) => project.category === activeFilter);
 
   return (
     <motion.div
@@ -159,7 +162,17 @@ function Projects() {
                   <h3 className="font-display text-xl font-semibold text-navy-900 dark:text-white mb-1">
                     {project.title}
                   </h3>
-                  <p className="text-sm text-accent-500 mb-3">{project.company}</p>
+                  <p className="text-sm text-accent-500 mb-1">{project.company}</p>
+                  {project.dates && (
+                    <p className="text-xs text-navy-500 dark:text-navy-400 mb-3">
+                      {project.ongoing && (
+                        <span className="inline-block mr-2 px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-500 border border-emerald-500/20 font-medium">
+                          Ongoing
+                        </span>
+                      )}
+                      {project.dates}
+                    </p>
+                  )}
 
                   {/* Description */}
                   <p className="text-navy-600 dark:text-navy-300 text-sm mb-4 flex-grow">
