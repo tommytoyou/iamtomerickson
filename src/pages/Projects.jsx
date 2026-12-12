@@ -143,7 +143,10 @@ function Projects() {
                 exit={{ opacity: 0, scale: 0.9 }}
                 transition={{ duration: 0.3 }}
               >
-                <Card className="h-full flex flex-col group">
+                <Card
+                  className="h-full flex flex-col group shadow-lg shadow-navy-900/10 dark:shadow-black/40"
+                  background="bg-white dark:bg-navy-700 border border-navy-200 dark:border-navy-600"
+                >
                   {/* Project Image */}
                   <div className="w-full aspect-video overflow-hidden rounded-t-lg">
                     <ProjectImage src={project.image} alt={project.title} />
