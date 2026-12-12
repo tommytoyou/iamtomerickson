@@ -1,8 +1,9 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
-import { projects } from "../data/siteData";
-import { Card, SectionHeader } from "../components";
+import { projects } from "../data/projects";
+import Card from "../components/Card";
+import SectionHeader from "../components/SectionHeader";
 import { ImageIcon, ExternalLinkIcon } from "../components/Icons";
 
 function ProjectImage({ src, alt }) {
