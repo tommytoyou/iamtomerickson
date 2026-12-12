@@ -56,7 +56,7 @@ export const projects = [
     category: "Space Tech",
     dates: "Jun 2024 – Jan 2026",
     ongoing: false,
-    description: "6U CubeSat class for space situational awareness, PNT, space weather intelligence and deep space communications at Venus, Earth, Luna and Mars Lagrange points (L4/L5). Bill of materials complete; engineering model in development.",
+    description: "6U CubeSat class for space situational awareness, PNT, space weather intelligence and deep space communications at Venus, Earth, Luna and Mars Lagrange points (L4/L5). Successfully completed: bill of materials and engineering model design.",
     tags: ["CubeSat", "PNT", "Deep Space", "Aerospace"],
     image: "/images/projects/spacedrone.jpg"
   },

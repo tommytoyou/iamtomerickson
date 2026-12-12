@@ -9,7 +9,7 @@ export const personalInfo = {
   website: "https://iamtomerickson.com",
   companyWebsite: "https://tswi.us",
   bio: {
-    short: "Recent KU B.Sc. Project Management graduate (Dec 2025, Honor Roll). Founder and CEO of Deep Space Dynamics. 15+ years scaling initiatives across aerospace, AI, government, and international markets.",
+    short: "Founder & CEO of Grantentic, an agentic AI platform I built solo that drafts SBIR Phase I Project Pitches and full proposals for deep tech, aerospace and dual-use startups pursuing NSF, DoD and NASA funding. Recent KU B.Sc. Project Management graduate (Dec 2025, Honor Roll) with 15+ years scaling initiatives across aerospace, AI, government, and international markets.",
     extended: [
       "Founder, project leader, and strategist with 15+ years scaling technology-driven initiatives across aerospace, AI, government programs, and international markets.",
       "Proven ability to lead distributed organizations and translate frontier technologies into viable platforms.",
@@ -68,11 +68,12 @@ export const navigation = [
 export const experience = [
   {
     id: "grantentic",
-    title: "Founder",
+    title: "Founder & CEO",
     company: "Grantentic",
     location: "Remote",
     dateRange: "Jun 2026 – Present",
     isCurrent: true,
+    description: "Agentic AI platform that drafts SBIR Phase I Project Pitches and full proposals for deep tech, aerospace and dual-use startups pursuing NSF, DoD and NASA funding.",
     highlights: [
       "Built and launched solo an agentic AI platform that automates SBIR Phase I Project Pitches and full proposals for deep tech, aerospace, and dual-use startups pursuing non-dilutive federal funding from NSF, DoD, and NASA.",
       "Technical stack: Python, FastAPI, HTMX, and the Claude API. Features a full Generate → Critique → Refine agentic workflow, agency-specific templates, real-time compliance validation, 7-point quality checks, Stripe payments, and exports submission-ready Word documents.",
@@ -90,7 +91,7 @@ export const experience = [
     highlights: [
       "Early-stage aerospace company developing space situational awareness and space weather intelligence capabilities for satellite operators, aviation, and critical infrastructure.",
       "TSWI (tswi.us) — a tactical space weather intelligence platform, live in beta — delivers real-time solar monitoring, AI-powered flare predictions, 3D visualization, and operational decision support for satellite operators, aviation, power grid operators, and HF communications users.",
-      "Neuman-C, a 6U CubeSat class designed for space situational awareness and planetary science missions: BOM complete, engineering model in development.",
+      "Neuman-C, a 6U CubeSat class designed for space situational awareness and planetary science missions: successfully completed project, with the bill of materials and engineering model design finished.",
       "Directed SBIR abstract and NSF pitch for a proof-of-concept deployment of CubeSats at Venus, Earth, Luna, and Mars gravitationally stable Lagrange points (L4/L5). Secured technical partnerships in post-quantum encryption (CYber Intel Solutions), secure comms (SEQRE), radiation resilience (The Rad Team), and AI-driven space autonomy.",
       "AI native: AI is embedded at every stage of the development lifecycle, from spacecraft design through operational data services, enabling a small team to ship at the pace and quality previously reserved for large aerospace primes.",
       "Also supports external clients through contract engagements in agentic AI development, technical program management, and space weather intelligence consulting."
@@ -169,6 +170,7 @@ export const experience = [
     location: "International",
     dateRange: "Jan 2008 – Present",
     isCurrent: false,
+    description: "Leadership development programs and project management consulting for executives and organizations.",
     isOlder: true,
     highlights: [
       "Designed and delivered year-long leadership development programs for mid-level and senior executives at Benchmark Inc. and Genus plc.",

@@ -45,8 +45,8 @@ function Home() {
   };
 
   // Get current role info
-  const currentRole = experience.find(e => e.isCurrent);
-  const dsdRole = experience.find(e => e.id === "deep-space-dynamics");
+  const currentRole = experience.find(e => e.id === "grantentic");
+  const consultingRole = experience.find(e => e.id === "tom-erickson-consulting");
 
   return (
     <motion.div
@@ -175,15 +175,15 @@ function Home() {
                   </div>
                   <div>
                     <h3 className="font-display text-xl font-semibold text-navy-900 dark:text-white mb-2">
-                      Deep Space Dynamics
+                      Grantentic
                     </h3>
                     <p className="text-navy-600 dark:text-navy-300 text-sm mb-4">
-                      {dsdRole?.description}
+                      {currentRole?.description}
                     </p>
                     <ul className="space-y-1 text-sm text-navy-500 dark:text-navy-400">
-                      <li>Neuman-class 6U SpaceDrone Platform</li>
-                      <li>TSWI-AI Dashboard</li>
-                      <li>Grantentic GenAI</li>
+                      <li>Founder &amp; CEO</li>
+                      <li>Generate, critique and refine agentic workflow</li>
+                      <li>Live at grantentic.us</li>
                     </ul>
                   </div>
                 </div>
@@ -202,7 +202,7 @@ function Home() {
                       Independent Consulting
                     </h3>
                     <p className="text-navy-600 dark:text-navy-300 text-sm mb-4">
-                      {currentRole?.description}
+                      {consultingRole?.description}
                     </p>
                     <div className="flex flex-wrap gap-2">
                       <span className="px-2 py-1 text-xs rounded bg-accent-500/10 text-accent-500">29+ Projects</span>
