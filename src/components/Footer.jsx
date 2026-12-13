@@ -119,8 +119,7 @@ function Footer() {
             </p>
             <p className="flex items-center gap-1">
               Built with{" "}
-              <span className="text-red-500 animate-pulse">&#x2665;</span>{" "}
-              in Cambodia
+              <span className="text-red-500 animate-pulse">&#x2665;</span>
             </p>
           </div>
         </motion.div>
