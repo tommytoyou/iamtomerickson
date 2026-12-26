@@ -174,7 +174,7 @@ export const experience = [
     isOlder: true,
     highlights: [
       "Designed and delivered year-long leadership development programs for mid-level and senior executives at Benchmark Inc. and Genus plc.",
-      "Facilitated international Mini-LLM seminars in partnership with Imperial University of Kyushu and Chicago-Kent School of Law."
+      "Facilitated international Mini-LLM seminars in partnership with Imperial University of Kyushu and Chicago-Kent College of Law."
     ]
   }
 ];
@@ -209,12 +209,13 @@ export const certifications = [
 ];
 
 export const education = [
+  { degree: "MBA", field: "International Business", school: "University of Kansas School of Business", year: "Expected May 2028", honors: "GPA 4.0 to date" },
   { degree: "B.Sc.", field: "Project Management", school: "University of Kansas", year: "Dec 2025", honors: "Honor Roll" },
   { degree: "A.S.", field: "Business", school: "Lee College", year: "May 2022", honors: "Cum Laude" },
   { degree: "Certificate", field: "Software Engineering", school: "General Assembly", year: "Apr 2021", honors: null }
 ];
 
-export const affiliations = ["DARPA Connect", "PMI", "Toastmasters International (leadership roles)", "Registered Lobbyist (2025)"];
+export const affiliations = ["DARPA Connect", "PMI", "Toastmasters International (leadership roles)"];
 
 export const languages = [
   { name: "English", level: "Native" },
