@@ -44,7 +44,7 @@ export const projects = [
     category: "GenAI/SaaS",
     dates: "Aug 2026 – Present",
     ongoing: true,
-    description: "Free library of 2,430 ready-to-use AI prompts for solopreneurs and small businesses, covering 20 business areas, with search and filters for Claude, ChatGPT, Gemini and Midjourney.",
+    description: "Free library of 2,430+ ready-to-use business prompts across 20 categories for solopreneurs and small businesses, with search and filters, for Claude, ChatGPT, Gemini, Manus and Grok.",
     tags: ["Next.js", "TypeScript", "Tailwind", "Vercel"],
     url: "https://www.aipromptlibrary.us",
     image: "/images/projects/promptlibrary.jpg"
